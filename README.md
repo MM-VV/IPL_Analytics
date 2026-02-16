@@ -23,7 +23,7 @@ To identify:
 
 - Python  
 - BeautifulSoup  
-- Anaconda
+- Anaconda /Spyder
 - CSV / Excel  
 - Tableau  
 - Twitter Hashtag Analysis  
@@ -77,8 +77,6 @@ Twitter hashtag analysis revealed:
 - Predominantly positive sentiment surrounding IPL  
 
 ---
-
-## 🤔 So What
 
 ## 🤔 So What
 
