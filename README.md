@@ -2,11 +2,10 @@
 
 ## 📌 Project Overview
 
-This project analyzes the Indian Premier League (IPL) using web scraping, data cleaning, visualization, and sentiment analysis techniques.
-
-The objective was to collect historical IPL data, analyze team performance trends, and evaluate social media engagement to support informed sponsorship decisions.
-
 ![IPL Dashboard](IPL_Analytics_Dashboard.png)
+
+This project analyzes the Indian Premier League (IPL) using web scraping, data cleaning, visualization, and sentiment analysis techniques. The objective was to collect historical IPL data, analyze team performance trends, and evaluate social media engagement to support informed sponsorship decisions.
+
 ---
 
 ## 🎯 Business Objective
@@ -24,7 +23,7 @@ To identify:
 
 - Python  
 - BeautifulSoup  
-- Anaconda / Spyder  
+- Anaconda
 - CSV / Excel  
 - Tableau  
 - Twitter Hashtag Analysis  
@@ -44,6 +43,11 @@ The process included:
 - Cleaning and consolidating multi-year data  
 - Preparing the dataset for visualization  
 
+## ▶️ How to Run
+pip install beautifulsoup4 lxml
+
+python scrape_ipl_stats.py --year 2018 --out ipl_stats_2018.csv
+
 ---
 
 ## 📊 Performance Analysis
@@ -57,10 +61,11 @@ Using Tableau, the dataset was analyzed to evaluate:
 
 ### 🔎 Key Insights
 
-- Chennai Super Kings (CSK) and Mumbai Indians (MI) demonstrate strong long-term performance.
-- Teams with sustained playoff appearances show greater competitive stability.
-- Franchise instability impacts long-term performance trends.
-
+- Chennai Super Kings (CSK) and Mumbai Indians (MI) consistently ranked among the top teams in cumulative points across active seasons (2008–2018), indicating long-term competitive dominance.
+- Teams with repeated playoff appearances maintained stronger year-over-year point accumulation compared to short-lived or dissolved franchises.
+- Newly introduced or suspended teams showed visible fluctuations in cumulative points, reflecting instability in long-term performance.
+- Sustained high point totals correlate with stronger brand continuity and fan retention.
+- CSK maintained one of the highest cumulative point totals despite missing two seasons due to suspension, highlighting resilience in performance.
 ---
 
 ## 🐦 Social Media Insights
@@ -75,9 +80,13 @@ Twitter hashtag analysis revealed:
 
 ## 🤔 So What
 
-Consistent team performance combined with strong digital engagement suggests lower sponsorship risk and stronger brand visibility.
+## 🤔 So What
 
-Teams with established fan bases and competitive stability present more reliable long-term investment opportunities.
+The cumulative performance analysis shows that long-term consistency is a stronger indicator of sponsorship value than short-term success.
+
+Franchises such as CSK and MI, which maintained high cumulative points across multiple seasons, demonstrate competitive resilience and sustained fan engagement. This reduces sponsorship volatility and increases long-term brand exposure.
+
+For sponsors, aligning with historically stable teams offers more predictable ROI compared to investing in newly introduced or inconsistent franchises.
 
 ---
 
